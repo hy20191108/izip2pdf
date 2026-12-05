@@ -9,3 +9,4 @@ wheels/
 # venv
 .venv
 .serena/
+.claude/settings.local.json
