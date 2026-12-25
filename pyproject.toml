@@ -2,7 +2,7 @@
 name = "izip2pdf"
 version = "0.2.1"
 description = "convert zip file including image to pdf file"
-authors = [{ name = "hy20191108", email = "zwwp9976@gmail.com" }]
+authors = [{ name = "hy20191108" }]
 dependencies = [
     "img2pdf>=0.5.1",
     "tqdm>=4.66.4",
